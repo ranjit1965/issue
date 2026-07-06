@@ -1,0 +1,10 @@
+A web server running on this Red Hat-based system is not accessible.
+
+As a system administrator, your task is to:
+
+Identify why the web server service is not running
+Fix the issue without reinstalling the package
+Ensure the service starts automatically on boot
+Verify that the service is working correctly
+
+Use system logs and service management tools to troubleshoot.

@@ -1,0 +1,4 @@
+A user named student1 was created on the system.
+However, when trying to log in as this user, the system does not allow the login.
+
+Even though the username and password are correct, the login attempt fails.

@@ -1,0 +1,37 @@
+#!/bin/bash
+
+LAB_DIR="$HOME/labs"
+
+if [ $# -lt 2 ]; then
+    echo "Usage: lab {start|stop} {labname}"
+    exit 1
+fi
+
+ACTION=$1
+LABNAME=$2
+TARGET_DIR="$LAB_DIR/$LABNAME"
+
+if [ ! -d "$TARGET_DIR" ]; then
+    echo "Lab '$LABNAME' does not exist."
+    exit 1
+fi
+
+case "$ACTION" in
+    start)
+        if [ -x "$TARGET_DIR/start.sh" ]; then
+            cd "$TARGET_DIR" && ./start.sh
+        else
+            echo "start.sh not found or not executable."
+        fi
+        ;;
+    stop)
+        if [ -x "$TARGET_DIR/stop.sh" ]; then
+            cd "$TARGET_DIR" && ./stop.sh
+        else
+            echo "stop.sh not found or not executable."
+        fi
+        ;;
+    *)
+        echo "Invalid action. Use start or stop."
+        ;;
+esac

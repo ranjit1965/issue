@@ -1,0 +1,6 @@
+A new user student1 was created on the Linux system. password for this student1 user is redhat.
+The administrator attempted to give sudo privileges to this user.
+
+However, after the configuration, sudo commands are not working correctly.
+
+When trying to run a sudo command, an error appears.
